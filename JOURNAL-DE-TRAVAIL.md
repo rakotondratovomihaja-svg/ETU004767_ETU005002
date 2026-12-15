@@ -35,13 +35,13 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |binome | Amies| terminé| |
-| 1 | Table `categorie`, menu issu de la base |Amies | | à faire| |
-| 2 | Table `produit`, liste des produits d'une catégorie | | |à faire | |
-| 3 | Fiche produit | | | à faire| |
-| 4 | Backoffice : ajout et liste | | | à faire| |
-| 5 | Backoffice : modification | | | à faire| |
-| 6 | Backoffice : suppression, photos multiples | | | à faire| |
-| 7 | CRUD catégorie, validations | | | à faire| |
+| 1 | Table `categorie`, menu issu de la base | Mihajamampionona KoloinaValimbavaka | | à faire| |
+| 2 | Table `produit`, liste des produits d'une catégorie | Peter Precieux Netanyahou| |à faire | |
+| 3 | Fiche produit |Mihajamampionona KoloinaValimbavaka  | | à faire| |
+| 4 | Backoffice : ajout et liste |Peter Precieux Netanyahou  | | à faire| |
+| 5 | Backoffice : modification |Mihajamampionona KoloinaValimbavaka  | | à faire| |
+| 6 | Backoffice : suppression, photos multiples |Peter Precieux Netanyahou  | | à faire| |
+| 7 | CRUD catégorie, validations |Mihajamampionona KoloinaValimbavaka  | | à faire| |
 
 ---
 
