@@ -1,0 +1,8 @@
+{
+    "require": {
+        "flightphp/core": "^3.0"
+    },
+    "autoload": {
+        "files": ["app/helpers.php"]
+    }
+}
